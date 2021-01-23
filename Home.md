@@ -1,0 +1,8 @@
+# Welcome to the Better Default Biomes wiki!
+![](https://i.imgur.com/FwijJCY.png)
+
+A highly configurable mod that tries to enhance the vanilla world with various tweaks and additions. I want to add lots more mobs, plants, structures, tweaks and other types of generation in the future.
+
+Here you can find information about the various features this mod has, and other useful info!
+
+# Check the sidebar to get started! -->
