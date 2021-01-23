@@ -1,0 +1,1 @@
+This mod adds 16 new trades to the game.
