@@ -1,0 +1,1 @@
+[Home](https://github.com/Xratedjunior/Better-Default-Biomes/wiki)
