@@ -1,4 +1,4 @@
-This page gives a list of all the Biomes that are part of the **"jungle"** Category.
+This page gives a list of all the Biomes that are part of the **"taiga"** Category.
 
 ### Vanilla Minecraft:
 - minecraft:giant_spruce_taiga
