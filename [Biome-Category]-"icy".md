@@ -12,6 +12,16 @@ This page gives a list of all the Biomes that are part of the **"icy"** Category
 - biomesoplenty:snowy_fir_clearing
 - biomesoplenty:snowy_maple_forest
 
+### Oh The Biomes You'll Go:
+- byg:alps
+- byg:frozen_lake
+- byg:lush_tundra
+- byg:northern_forest
+- byg:shattered_glacier
+- byg:snowy_deciduous_clearing
+- byg:snowy_deciduous_forest
+- byg:snowy_deciduous_forest_hills
+
 ### TerraForged:
 - terraforged:snowy_fir_forest
 
