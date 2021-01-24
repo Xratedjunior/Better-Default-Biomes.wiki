@@ -8,7 +8,7 @@
 * Jungle Creeper
 * Lost Miner
 * Frozen Zombie
-* Desert Bandit
+* [Desert Bandit](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BMob,-Hostile%5D-Desert-Bandit)
 
 **Passive Mobs**
 * Camel
