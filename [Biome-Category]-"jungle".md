@@ -1,6 +1,6 @@
 This page gives a list of all the Biomes that are part of the "jungle" Category.
 
-### Vanilla Minecraft:
+### Vanilla Minecraft: _(1.16.5)_
 
 - minecraft:bamboo_jungle
 - minecraft:bamboo_jungle_hills
