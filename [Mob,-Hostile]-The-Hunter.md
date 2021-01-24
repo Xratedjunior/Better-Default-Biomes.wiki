@@ -19,7 +19,7 @@ _(The firing rate doubles on the Hard difficulty. It goes from a 2 second delay 
 The Hunter always spawns with a custom named Bow, enchanted with Power I and Punch I.
 
 ### Targets
-Possible targets for The Hunter are: Players, Desert Bandits, Iron Golems, Cows and Pigs.
+Possible targets for The Hunter are: Players, [Desert Bandits](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BMob,-Hostile%5D-Desert-Bandit), Iron Golems, Cows and Pigs.
 
 # The Head Hunter
 
