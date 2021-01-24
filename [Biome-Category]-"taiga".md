@@ -12,6 +12,21 @@ This page gives a list of all the Biomes that are part of the **"taiga"** Catego
 - minecraft:taiga_hills
 - minecraft:taiga_mountains
 
+### Biomes O' Plenty:
+- biomesoplenty:burnt_forest
+- biomesoplenty:coniferous_forest
+- biomesoplenty:coniferous_lakes
+- biomesoplenty:dead_forest
+- biomesoplenty:fir_clearing
+- biomesoplenty:flower_meadow
+- biomesoplenty:meadow
+- biomesoplenty:meadow_forest
+- biomesoplenty:ominous_mire
+- biomesoplenty:ominous_woods
+- biomesoplenty:tundra
+- biomesoplenty:tundra_basin
+- biomesoplenty:tundra_bog
+
 ### TerraForged:
 - terraforged:cold_steppe
 - terraforged:fir_forest
