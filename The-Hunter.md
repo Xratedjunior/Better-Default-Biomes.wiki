@@ -19,4 +19,8 @@ The Hunter always spawns with a custom named Bow, enchanted with Power I and Pun
 ### Targets
 Possible targets for The Hunter are: Players, Desert Bandits, Iron Golems, Cows and Pigs.
 
+# The Head Hunter
+
+A really rare variant of The Hunter.
+
 # Configurable Options
