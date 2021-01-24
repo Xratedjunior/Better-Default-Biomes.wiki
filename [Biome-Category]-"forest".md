@@ -12,6 +12,24 @@ This page gives a list of all the Biomes that are part of the **"forest"** Categ
 - minecraft:wooded_hills
 
 ### Biomes O' Plenty:
+- biomesoplenty:bamboo_blossom_grove
+- biomesoplenty:cherry_blossom_grove
+- biomesoplenty:grove
+- biomesoplenty:grove_clearing
+- biomesoplenty:grove_lakes
+- biomesoplenty:jade_cliffs
+- biomesoplenty:mystic_grove
+- biomesoplenty:mystic_plains
+- biomesoplenty:orchard
+- biomesoplenty:rainbow_hills
+- biomesoplenty:redwood_forest
+- biomesoplenty:redwood_forest_edge
+- biomesoplenty:redwood_hills
+- biomesoplenty:seasonal_forest
+- biomesoplenty:seasonal_orchard
+- biomesoplenty:seasonal_pumpkin_patch
+- biomesoplenty:silkglade
+- biomesoplenty:silkglade_nest
 
 ### Oh The Biomes You'll Go:
 
