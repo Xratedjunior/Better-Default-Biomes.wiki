@@ -3,7 +3,7 @@
 [![](https://i.imgur.com/l62s4Zu.png)Trading](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/Trading)
 
 **Hostile Mobs**
-* Hunter
+* [Hunter](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/The-Hunter)
 * Jungle Creeper
 * Lost Miner
 * Frozen Zombie
