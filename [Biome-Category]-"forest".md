@@ -32,6 +32,44 @@ This page gives a list of all the Biomes that are part of the **"forest"** Categ
 - biomesoplenty:silkglade_nest
 
 ### Oh The Biomes You'll Go:
+- byg:ancient_forest
+- byg:araucaria_forest
+- byg:aspen_clearing
+- byg:aspen_forest
+- byg:aspen_forest_hills
+- byg:bamboo_forest
+- byg:boreal_clearing
+- byg:boreal_forest
+- byg:boreal_forest_hills
+- byg:cherry_blossom_clearing
+- byg:cherry_blossom_forest
+- byg:deciduous_clearing
+- byg:deciduous_forest
+- byg:deciduous_forest_hills
+- byg:ebony_hills
+- byg:ebony_woods
+- byg:enchanted_forest
+- byg:enchanted_forest_hills
+- byg:flowering_ancient_forest
+- byg:glowing_ancient_forest
+- byg:pumpkin_forest
+- byg:red_oak_forest
+- byg:red_oak_forest_hills
+- byg:redwood_clearing
+- byg:redwood_mountains
+- byg:redwood_tropics
+- byg:seasonal_birch_forest
+- byg:seasonal_birch_forest_hills
+- byg:seasonal_deciduous_clearing
+- byg:seasonal_deciduous_forest
+- byg:seasonal_deciduous_forest_hills
+- byg:seasonal_forest
+- byg:seasonal_forest_hills
+- byg:twilight_valley
+- byg:twilight_valley_hills
+- byg:weeping_witch_clearing
+- byg:weeping_witch_forest
+- byg:woodlands
 
 ### Autumnity:
 - autumnity:maple_forest
