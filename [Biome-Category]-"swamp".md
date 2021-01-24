@@ -4,6 +4,14 @@ This page gives a list of all the Biomes that are part of the **"swamp"** Catego
 - minecraft:swamp
 - minecraft:swamp_hills
 
+### Biomes O' Plenty:
+- biomesoplenty:bayou
+- biomesoplenty:bayou_mangrove
+- biomesoplenty:dead_swamp
+- biomesoplenty:deep_bayou
+- biomesoplenty:wetland
+- biomesoplenty:wetland_marsh
+
 ### TerraForged:
 - terraforged:cold_marshland
 - terraforged:frozen_marsh
