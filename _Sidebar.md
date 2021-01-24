@@ -4,7 +4,7 @@
 
 **Hostile Mobs**
 
-* [![](https://i.imgur.com/l6Z4r1R.png)Hunter](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/The-Hunter)
+* [![](https://i.imgur.com/l6Z4r1R.png)Hunter](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BHostile-Mob%5D-The-Hunter)
 * Jungle Creeper
 * Lost Miner
 * Frozen Zombie
