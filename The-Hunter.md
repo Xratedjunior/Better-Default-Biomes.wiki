@@ -3,7 +3,10 @@
 The hunter, added in Alpha 1.0.0, is where this mod all started. Originally uploaded as a standalone mod, [The Hunter Mod](https://www.curseforge.com/minecraft/mc-mods/hunter-mod-forge), this mob quickly became the building ground of **Better Default Biomes**.
 
 ### Spawn Characteristics
-The Hunter will only spawn above ground and on grass surfaces. 
+The Hunter will only spawn above ground and on grass surfaces.
+By default The Hunter will spawn in all the Biomes which are in the "jungle" Biome Category.
+
+_(Here's a list of those Biomes.)_
 
 ### Attributes
 The movement speed is just as fast as a Skeleton and The Hunter has the same firing rate. However, the arrows will fly faster and more direct.
