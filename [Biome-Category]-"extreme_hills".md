@@ -11,4 +11,11 @@ This page gives a list of all the Biomes that are part of the **"extreme_hills"*
 - biomesoplenty:highland
 - biomesoplenty:highland_crag
 
+### Oh The Biomes You'll Go:
+- byg:alpine_foothills
+- byg:bluff_peaks
+- byg:bluff_steeps
+- byg:dover_mountains
+- byg:skyris_highlands
+
 [_(Here's a list of all the mods I checked.)_](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-Mod-Versions)
