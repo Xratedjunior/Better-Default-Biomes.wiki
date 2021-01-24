@@ -12,6 +12,19 @@ This page gives a list of all the Biomes that are part of the **"swamp"** Catego
 - biomesoplenty:wetland
 - biomesoplenty:wetland_marsh
 
+### Oh The Biomes You'll Go:
+- byg:bayou
+- byg:bog
+- byg:cold_swamplands
+- byg:coral_mangroves
+- byg:cypress_swamplands
+- byg:fresh_water_lake
+- byg:glowshroom_bayou
+- byg:mangrove_marshes
+- byg:marshlands
+- byg:polluted_lake
+- byg:vibrant_swamplands
+
 ### TerraForged:
 - terraforged:cold_marshland
 - terraforged:frozen_marsh
