@@ -1,4 +1,4 @@
-This page gives a list of all the Biomes that are part of the "forest" Category.
+This page gives a list of all the Biomes that are part of the **"forest"** Category.
 
 ### Vanilla Minecraft: _(1.16.5)_
 - minecraft:birch_forest
@@ -30,4 +30,4 @@ This page gives a list of all the Biomes that are part of the "forest" Category.
 
 ### TerraForged: _(0.2.0-RC-3)_
 
-### The Endergetic Expansion: _(3.0.0)_
+[_(Here's a list of all the mods I checked.)_](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-Mod-Versions)
