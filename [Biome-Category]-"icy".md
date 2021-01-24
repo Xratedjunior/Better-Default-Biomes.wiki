@@ -5,6 +5,13 @@ This page gives a list of all the Biomes that are part of the **"icy"** Category
 - minecraft:snowy_mountains
 - minecraft:snowy_tundra
 
+### Biomes O' Plenty:
+- biomesoplenty:alps
+- biomesoplenty:alps_foothills
+- biomesoplenty:snowy_coniferous_forest
+- biomesoplenty:snowy_fir_clearing
+- biomesoplenty:snowy_maple_forest
+
 ### TerraForged:
 - terraforged:snowy_fir_forest
 
