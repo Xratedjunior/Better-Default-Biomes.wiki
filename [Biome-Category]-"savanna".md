@@ -12,6 +12,10 @@ This page gives a list of all the Biomes that are part of the **"savanna"** Cate
 - biomesoplenty:scrubland
 - biomesoplenty:wooded_scrubland
 
+### Oh The Biomes You'll Go:
+- byg:araucaria_savanna
+- byg:baobab_savanna
+
 ### TerraForged:
 - terraforged:savanna_scrub
 - terraforged:shattered_savanna_scrub
