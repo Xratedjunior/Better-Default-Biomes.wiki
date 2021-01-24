@@ -17,8 +17,8 @@
 * Frog
 
 **Biome Categories**
-* None
-* Taiga
+* [None](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22none%22)
+* [Taiga](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22taiga%22)
 * [Extreme Hills](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22extreme_hills%22)
 * [Jungle](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22jungle%22)
 * Mesa
