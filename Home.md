@@ -1,5 +1,5 @@
 # Welcome to the Better Default Biomes wiki!
-![](https://i.imgur.com/FwijJCY.png)
+[![](https://i.imgur.com/FwijJCY.png)](https://www.curseforge.com/minecraft/mc-mods/better-default-biomes)
 
 A highly configurable mod that tries to enhance the vanilla world with various tweaks and additions. I want to add lots more mobs, plants, structures, tweaks and other types of generation in the future.
 
