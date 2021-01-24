@@ -6,6 +6,12 @@ This page gives a list of all the Biomes that are part of the **"savanna"** Cate
 - minecraft:shattered_savanna
 - minecraft:shattered_savanna_plateau
 
+### Biomes O' Plenty:
+- biomesoplenty:dry_boneyard
+- biomesoplenty:dryland
+- biomesoplenty:scrubland
+- biomesoplenty:wooded_scrubland
+
 ### TerraForged:
 - terraforged:savanna_scrub
 - terraforged:shattered_savanna_scrub
