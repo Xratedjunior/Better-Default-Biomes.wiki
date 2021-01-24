@@ -1,11 +1,11 @@
-This page gives a list of all the Biomes that are part of the **"jungle"** Category.
+This page gives a list of all the Biomes that are part of the **"desert"** Category.
 
-### Vanilla Minecraft: _(1.16.5)_
+### Vanilla Minecraft:
 - minecraft:desert
 - minecraft:desert_hills
 - minecraft:desert_lakes
 
-### Atmospheric: _(3.0.0)_
+### Atmospheric:
 - atmospheric:dunes
 - atmospheric:dunes_hills
 - atmospheric:flourishing_dunes
