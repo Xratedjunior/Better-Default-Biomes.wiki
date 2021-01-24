@@ -10,7 +10,7 @@
 * Desert Bandit
 
 **Passive Mobs**
-Camel
-Duck
-Zebra
-Frog
+* Camel
+* Duck
+* Zebra
+* Frog
