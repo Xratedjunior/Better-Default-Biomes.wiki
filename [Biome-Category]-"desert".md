@@ -11,6 +11,17 @@ This page gives a list of all the Biomes that are part of the **"desert"** Categ
 - biomesoplenty:wasteland
 - biomesoplenty:wooded_wasteland
 
+### Oh The Biomes You'll Go:
+- byg:canyon_edge
+- byg:canyons
+- byg:dunes
+- byg:lush_red_desert
+- byg:mojave_desert
+- byg:oasis
+- byg:red_desert
+- byg:red_desert_dunes
+- byg:shrublands
+
 ### Atmospheric:
 - atmospheric:dunes
 - atmospheric:dunes_hills
