@@ -16,12 +16,6 @@ This page gives a list of all the Biomes that are part of the "jungle" Category.
 ### Autumnity: _(2.0.1)_
 
 ### Atmospheric: _(3.0.0)_
-- atmospheric:dunes
-- atmospheric:dunes_hills
-- atmospheric:flourishing_dunes
-- atmospheric:petrified_dunes
-- atmospheric:rocky_dunes
-- atmospheric:rocky_dunes_hills
 
 ### TerraForged: _(0.2.0-RC-3)_
 
