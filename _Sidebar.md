@@ -20,7 +20,7 @@
 * None
 * Taiga
 * Extreme Hills
-* Jungle
+* [Jungle](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22jungle%22)
 * Mesa
 * Plains
 * Savanna
