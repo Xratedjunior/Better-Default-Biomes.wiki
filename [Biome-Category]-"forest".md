@@ -16,6 +16,9 @@ This page gives a list of all the Biomes that are part of the "forest" Category.
 ### Oh The Biomes You'll Go: _(1.1.6 MCV)_
 
 ### Autumnity: _(2.0.1)_
+- autumnity:maple_forest
+- autumnity:maple_forest_hills
+- autumnity:pumpkin_fields
 
 ### Atmospheric: _(3.0.0)_
 - atmospheric:rainforest
