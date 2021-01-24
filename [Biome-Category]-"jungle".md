@@ -17,6 +17,19 @@ This page gives a list of all the Biomes that are part of the **"jungle"** Categ
 - biomesoplenty:rainforest_cliffs
 - biomesoplenty:rainforest_floodplain
 
+### Oh The Biomes You'll Go:
+- byg:crag_gardens
+- byg:fungal_patch
+- byg:guiana_clearing
+- byg:guiana_shield
+- byg:jacaranda_clearing
+- byg:jacaranda_forest
+- byg:jacaranda_forest_hills
+- byg:tropical_fungal_forest
+- byg:tropical_fungal_rainforest_hills
+- byg:tropical_rainforest
+- byg:tropical_rainforest_hills
+
 ### TerraForged:
 - terraforged:stone_forest
 
