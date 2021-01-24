@@ -5,6 +5,12 @@ This page gives a list of all the Biomes that are part of the **"desert"** Categ
 - minecraft:desert_hills
 - minecraft:desert_lakes
 
+### Biomes O' Plenty:
+- biomesoplenty:lush_desert
+- biomesoplenty:lush_savanna
+- biomesoplenty:wasteland
+- biomesoplenty:wooded_wasteland
+
 ### Atmospheric:
 - atmospheric:dunes
 - atmospheric:dunes_hills
