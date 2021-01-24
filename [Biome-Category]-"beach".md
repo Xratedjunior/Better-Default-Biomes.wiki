@@ -4,6 +4,10 @@ This page gives a list of all the Biomes that are part of the **"beach"** Catego
 - minecraft:beach
 - minecraft:snowy_beach
 
+### Biomes O' Plenty:
+- biomesoplenty:gravel_beach
+- biomesoplenty:tropic_beach
+
 ### TerraForged:
 - terraforged:warm_beach
 
