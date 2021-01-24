@@ -1,6 +1,6 @@
 This page gives a list of all the Biomes that are part of the "jungle" Category.
 
-### Vanilla Minecraft: _(1.16.5)_
+### Vanilla Minecraft:
 - minecraft:bamboo_jungle
 - minecraft:bamboo_jungle_hills
 - minecraft:jungle
@@ -9,14 +9,4 @@ This page gives a list of all the Biomes that are part of the "jungle" Category.
 - minecraft:modified_jungle
 - minecraft:modified_jungle_edge
 
-### Biomes O' Plenty: _(13.0.0.430)_
-
-### Oh The Biomes You'll Go: _(1.1.6 MCV)_
-
-### Autumnity: _(2.0.1)_
-
-### Atmospheric: _(3.0.0)_
-
-### TerraForged: _(0.2.0-RC-3)_
-
-### The Endergetic Expansion: _(3.0.0)_
+[_(Here's a list of all the mods I checked.)_](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-Mod-Versions)
