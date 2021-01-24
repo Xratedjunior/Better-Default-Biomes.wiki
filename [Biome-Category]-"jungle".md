@@ -9,6 +9,14 @@ This page gives a list of all the Biomes that are part of the **"jungle"** Categ
 - minecraft:modified_jungle
 - minecraft:modified_jungle_edge
 
+### Biomes O' Plenty:
+- biomesoplenty:fungal_field
+- biomesoplenty:fungal_jungle
+- biomesoplenty:overgrown_fungal_jungle
+- biomesoplenty:rainforest
+- biomesoplenty:rainforest_cliffs
+- biomesoplenty:rainforest_floodplain
+
 ### TerraForged:
 - terraforged:stone_forest
 
