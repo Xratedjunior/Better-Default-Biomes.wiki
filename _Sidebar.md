@@ -19,7 +19,7 @@
 **Biome Categories**
 * None
 * Taiga
-* Extreme Hills
+* [Extreme Hills](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22extreme_hills%22)
 * [Jungle](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22jungle%22)
 * Mesa
 * Plains
