@@ -15,3 +15,22 @@
 * Duck
 * Zebra
 * Frog
+
+**Biome Categories**
+* None
+* Taiga
+* Extreme Hills
+* Jungle
+* Mesa
+* Plains
+* Savanna
+* Icy
+* Beach
+* Forest
+* Ocean
+* Desert
+* River
+* Swamp
+* Mushroom
+* Nether
+* The End
