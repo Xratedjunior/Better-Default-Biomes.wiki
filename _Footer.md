@@ -1,0 +1,1 @@
+Download the mod here: https://www.curseforge.com/minecraft/mc-mods/better-default-biomes
