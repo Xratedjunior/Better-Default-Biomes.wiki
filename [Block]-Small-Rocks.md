@@ -23,3 +23,7 @@ During natural generation the Small Rock will be matched to the Ground Block tha
 
 ### Configuration
 You can choose to disable stone variants, set a default variant and tweak generation frequencies and biomes.
+
+When you disable Stone variants of Small Rocks these should no longer generate in your world. However the default variant will overwrite this.
+
+The default variant is the variant that will be placed during generation if there is no matching stone type on the ground, but there is a random chance for this to be any of the enabled stone variants which don't include the Sandstone types.
