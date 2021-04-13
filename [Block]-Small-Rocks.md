@@ -2,17 +2,20 @@
 
 ![](https://i.imgur.com/p2vpAh3.png)
 
-Small Rocks have been added in Alpha 2.6.0
-
--types
+Small Rocks have been added in Alpha 2.6.0 and come in different stone variants:
+Stone, Cobblestone, Mossy, Andesite, Diorite, Granite, Sandstone and Red Sandstone.
 
 ### Attributes
--more rocks
--throw
+You can place up to 2 Small Rocks of the same stone variant together.
 
-### Creative Tools
--rotate
+You can also throw Small Rocks like Snowballs. They do 1 heart of damage if they hit an entity and are destroyed upon impact.
+
+#### Creative Tools
+In Creative mode you're able to rotate a Small Rock by right-clicking it with anything except the same Small Rock Variant.
 
 ### Generation
--biomes
--caves
+They will generate on the surface and in caves in all the Overworld Biomes.
+During natural generation the Small Rock will be matched to the Ground Block that it is placed on.
+
+### Configuration
+You can choose to disable stone variants, set a default variant and tweak generation frequencies and biomes.
