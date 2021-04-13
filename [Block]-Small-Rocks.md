@@ -13,8 +13,12 @@ You can also throw Small Rocks like Snowballs. They do 1 heart of damage if they
 #### Creative Tools
 In Creative mode you're able to rotate a Small Rock by right-clicking it with anything except the same Small Rock Variant.
 
+### Crafting
+You can use 4 Small Rocks in a square to craft their corresponding full Blocks.
+> (Small Stone Rocks can be crafted into Cobblestone instead of Stone)
+
 ### Generation
-They will generate on the surface and in caves in all the Overworld Biomes.
+Small Rocks will generate on the surface, in caves and on the bottom of oceans and rivers in all the Overworld Biomes.
 During natural generation the Small Rock will be matched to the Ground Block that it is placed on.
 
 ### Configuration
