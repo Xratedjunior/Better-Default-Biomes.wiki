@@ -1,5 +1,3 @@
-# Work in progress
-
 ![](https://i.imgur.com/p2vpAh3.png)
 
 Small Rocks have been added in Alpha 2.6.0 and come in different stone variants:
