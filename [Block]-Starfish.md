@@ -10,7 +10,7 @@ You can also give a Starfish a different colour by right-clicking it with a Dye 
 When you break a Starfish they will lose the property to emit light, but will keep the colour.
 
 ### Placement
-Out of the water Starfish can only be placed on the floor. However, in water a Starfish can be placed on all the sides of a Block.
+Out of the water Starfish can only be placed on the floor. However, in water a Starfish can be placed on all sides of a Block.
 
 ### Generation
 Starfish will generate in the following Vanilla Biomes: beach, lukewarm ocean, warm ocean and their corresponding deep variants with an increased frequency to generate on Coral Blocks in coral reefs.
