@@ -1,4 +1,4 @@
-![]([img]https://i.imgur.com/GNyAJWy.png[/img])
+![](https://i.imgur.com/GNyAJWy.png)
 
 Sandcastles have been added in Alpha 2.6.0. You need to mine them with Silk Touch or otherwise you will just get a Sand Block.
 
