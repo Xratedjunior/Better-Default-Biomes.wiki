@@ -16,4 +16,4 @@ Out of the water Starfish can only be placed on the floor. However, in water a S
 Starfish will generate in the following Vanilla Biomes: beach, lukewarm ocean, warm ocean and their corresponding deep variants with an increased frequency to generate on Coral Blocks in coral reefs.
 
 ### Configuration
-You can choose to Starfish, set the generation colours and tweak generation frequencies and biomes.
+You can choose to disable Starfish, set the generation colours and tweak generation frequencies and biomes.
