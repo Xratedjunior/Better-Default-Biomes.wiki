@@ -5,7 +5,7 @@ A highly configurable mod that tries to enhance the vanilla world with various t
 
 Here you can find information about the various features this mod has, and other useful info!
 
-# The latest update:
+# The latest update - Alpha 2.6.0:
 
 # Check the sidebar to get started! -->
 
