@@ -16,6 +16,12 @@
 * Zebra
 * Frog
 
+**Blocks**
+* Small Rock
+* Seashell
+* Sandcastle
+* Pinecone
+
 **Biome Categories**
 * [None](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22none%22)
 * [Taiga](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22taiga%22)
