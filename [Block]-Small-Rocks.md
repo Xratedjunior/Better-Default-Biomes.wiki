@@ -9,7 +9,7 @@ Stone, Cobblestone, Mossy, Andesite, Diorite, Granite, Sandstone and Red Sandsto
 You can place up to 2 Small Rocks of the same stone variant together.
 You're able to rotate a Small Rock by right-clicking it with anything except the same Small Rock Variant.
 
-You can also throw Small Rocks like Snowballs. They do 1 heart of damage if they hit an entity and are destroyed upon impact.
+You can also throw Small Rocks like Snowballs. They do 1 heart of damage if they hit an entity and have a 20% chance to be destroyed upon impact.
 
 ### Crafting
 You can use 4 Small Rocks in a square to craft their corresponding full Blocks.
