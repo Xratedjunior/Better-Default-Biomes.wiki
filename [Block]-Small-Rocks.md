@@ -18,7 +18,7 @@ Small Rocks will generate on the surface, in caves and on the bottom of oceans a
 During natural generation the Small Rock will be matched to the Ground Block that it is placed on.
 
 ### Configuration
-You can choose to disable stone variants, set a default variant and tweak generation frequencies and biomes.
+You can choose to disable all Small Rocks or some stone variants, set a default variant and tweak generation frequencies and biomes.
 
 When you disable Stone variants of Small Rocks these should no longer generate in your world. However the default variant will overwrite this.
 
