@@ -17,10 +17,10 @@
 * Frog
 
 **Blocks**
-* Small Rock
-* Seashell
-* Sandcastle
-* Pinecone
+* [Small Rock](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Small-Rocks)
+* [Seashell](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Seashell)
+* [Sandcastle](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Sandcastle)
+* [Pinecone](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Pinecone)
 
 **Biome Categories**
 * [None](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22none%22)
