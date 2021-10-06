@@ -8,7 +8,7 @@ Here you can find information about the various features this mod has, and other
 # The latest update - Alpha 2.6.0:
 Added Blocks:
 * [Small Rocks](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Small-Rocks)
-* [Seashells](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Sea-Shell)
+* [Seashells](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Seashell)
 * [Sandcastles](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Sandcastle)
 
 # Check the sidebar to get started! -->
