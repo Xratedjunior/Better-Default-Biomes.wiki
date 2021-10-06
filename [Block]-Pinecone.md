@@ -11,12 +11,7 @@ However, right-clicking with Bone Meal will grow a small spruce tree.
 You can use Pinecones for smelting. They have the same burn time as Sticks. (0.5 Items)
 
 ### Generation
-Small Rocks will generate on the surface, in caves and on the bottom of oceans and rivers in all the Overworld Biomes.
-During natural generation the Small Rock will be matched to the Ground Block that it is placed on.
+Seashells will generate in [Taiga](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22taiga%22) and [Forest](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22forest%22) Biome Categories by default.
 
 ### Configuration
-You can choose to disable stone variants, set a default variant and tweak generation frequencies and biomes.
-
-When you disable Stone variants of Small Rocks these should no longer generate in your world. However the default variant will overwrite this.
-
-The default variant is the variant that will be placed during generation if there is no matching stone type on the ground, but there is a random chance for this to be any of the enabled stone variants which don't include the Sandstone types.
+You can choose to disable Pinecones and tweak generation frequencies and biomes.
