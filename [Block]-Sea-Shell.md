@@ -1,4 +1,4 @@
-![](https://i.imgur.com/p2vpAh3.png)
+![](https://i.imgur.com/7p92dOt.png)
 
 Sea Shells have been added in Alpha 2.6.0.
 
