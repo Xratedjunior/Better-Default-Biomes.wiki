@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/28PZOSH.png)
 
-Starfish have been added in Alpha 2.6.0 and come in all the Minecraft colours.
+Starfish have been added in Alpha 2.6.0 and come in all the Minecraft colours. Starfish only generate in their natural generation colours which are: White, Orange, Magenta, Light Blue, Pink, Lime, Blue and Red by default.
 
 ### Attributes
 You're able to rotate a Starfish by right-clicking it.
