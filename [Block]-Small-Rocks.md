@@ -16,6 +16,7 @@ You can use 4 Small Rocks in a square to craft their corresponding full Blocks.
 ### Generation
 Small Rocks will generate on the surface, in caves and on the bottom of oceans and rivers in all the Overworld Biomes.
 During natural generation the Small Rock will be matched to the Ground Block that it is placed on.
+The mossy variant will generate in water.
 
 ### Configuration
 You can choose to disable all Small Rocks or some stone variants, set a default variant and tweak generation frequencies and biomes.
