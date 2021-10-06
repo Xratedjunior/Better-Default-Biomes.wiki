@@ -10,6 +10,7 @@ Added Blocks:
 * [Small Rocks](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Small-Rocks)
 * [Seashells](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Seashell)
 * [Sandcastles](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Sandcastle)
+* [Pinecones](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Pinecone)
 
 # Check the sidebar to get started! -->
 
