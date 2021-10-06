@@ -18,6 +18,7 @@
 
 **Blocks**
 * [Small Rock](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Small-Rocks)
+* [Starfish](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Starfish)
 * [Seashell](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Seashell)
 * [Sandcastle](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Sandcastle)
 * [Pinecone](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Pinecone)
