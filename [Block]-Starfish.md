@@ -1,4 +1,4 @@
-![](https://i.imgur.com/p2vpAh3.png)
+![](https://i.imgur.com/28PZOSH.png)
 
 Starfish have been added in Alpha 2.6.0 and come in all the Minecraft colours.
 
