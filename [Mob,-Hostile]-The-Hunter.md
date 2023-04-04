@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/rklwOfx.png?2)
 
-The hunter, added in Alpha 1.0.0, is where this mod all started. Originally uploaded as a standalone mod, [The Hunter Mod](https://www.curseforge.com/minecraft/mc-mods/hunter-mod-forge), this mob quickly became the building ground of **Better Default Biomes**.
+The hunter, added in Alpha 1.0.0, is where this mod all started. Originally uploaded as a standalone mod, [The Hunter Mod](https://www.curseforge.com/minecraft/mc-mods/hunter-mod-forge), this mob quickly became the building ground for **Better Default Biomes**.
 
 ### Spawn Characteristics
 The Hunter will only spawn above sea-level and on Grass Blocks.
