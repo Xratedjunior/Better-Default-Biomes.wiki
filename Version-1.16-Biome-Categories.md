@@ -1,4 +1,4 @@
-In Minecraft version 1.16, Biome Categories are used to group certain biomes together. 
+In Minecraft version 1.16, Biome Categories are used to group certain biomes together. I have checked the grouping of certain mods, but the best option for you and your modpack is to generate the custom info file.
 
 * [None](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/Version-1.16-%5BBiome-Category%5D-%22none%22)
 * [Taiga](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/Version-1.16-%5BBiome-Category%5D-%22taiga%22)
