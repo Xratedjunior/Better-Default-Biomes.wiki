@@ -1,3 +1,5 @@
+In Minecraft version 1.16, Biome Categories are used to group certain biomes together. 
+
 * [None](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22none%22)
 * [Taiga](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22taiga%22)
 * [Extreme Hills](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22extreme_hills%22)
