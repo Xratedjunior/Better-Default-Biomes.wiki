@@ -1,4 +1,4 @@
-![](https://i.imgur.com/rklwOfx.png?2)
+![](https://i.imgur.com/zwss1mVl.png)
 
 The Desert Bandits, added in Alpha 1.0.0.
 
