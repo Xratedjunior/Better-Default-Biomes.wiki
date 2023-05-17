@@ -23,5 +23,4 @@
 * [Sandcastle](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Sandcastle)
 * [Pinecone](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Pinecone)
 
-**[1.16 Biome Categories](https://www.youtube.com/watch?v=zBGcFOTnUHk)**
-* [Info](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/Version-1.16-Biome-Categories)
+**[1.16 Biome Categories](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/Version-1.16-Biome-Categories)**
