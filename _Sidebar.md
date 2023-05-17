@@ -24,4 +24,4 @@
 * [Pinecone](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBlock%5D-Pinecone)
 
 **1.16 Biome Categories**
-* [None](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-%22none%22)
+* [Info](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/Version-1.16-Biome-Categories)
