@@ -32,4 +32,4 @@ Possible targets for The Hunter are: Players, [Desert Bandits](https://github.co
 A really rare, even faster, variant of The Hunter. The Head Hunter also has a custom named Bow, but with the same enchantments as the normal Hunter.
 
 # Configurable Options
-
+Spawn weight, spawn biomes, Head Hunter, Head Hunter firing speed
