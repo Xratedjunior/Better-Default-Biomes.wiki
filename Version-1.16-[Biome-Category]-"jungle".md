@@ -33,4 +33,4 @@ This page gives a list of all the Biomes that are part of the **"jungle"** Categ
 ### TerraForged:
 - terraforged:stone_forest
 
-[_(Here's a list of all the mods I checked.)_](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/%5BBiome-Category%5D-Mod-Versions)
+[_(Here's a list of all the mods I checked.)_](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/Version-1.16-%5BBiome-Category%5D-Mod-Versions)
