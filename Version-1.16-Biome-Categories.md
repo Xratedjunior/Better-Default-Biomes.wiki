@@ -17,3 +17,5 @@ In Minecraft version 1.16, Biome Categories are used to group certain biomes tog
 * [Mushroom](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/Version-1.16-%5BBiome-Category%5D-%22mushroom%22)
 * [Nether](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/Version-1.16-%5BBiome-Category%5D-%22nether%22)
 * [The End](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/Version-1.16-%5BBiome-Category%5D-%22the_end%22)
+
+[_(Here's a list of all the mods I checked.)_](https://github.com/Xratedjunior/Better-Default-Biomes/wiki/Version-1.16-%5BBiome-Category%5D-Mod-Versions)
